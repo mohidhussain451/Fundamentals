@@ -1,0 +1,26 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Vivado generated project, cache & simulation artifacts
+*.xpr
+*.srcs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/
+
+# Compiled embedded & simulation binaries
+*.o
+*.elf
+*.bin
+*.hex
+*.d
