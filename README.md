@@ -11,3 +11,7 @@ Session 02:
 Session 03:
 - Self-Checking Testbench for Full Adder and 8 Bit Adder
 - Self-Checking Testbench Template
+
+Session 04:
+- Edited a copy of the master constraints file to map switches and LEDs to the inputs and outputs of the 8 bit adder
+- Fixed layout/formatting of README and repo overall + some addition of comments to boilerplate code
