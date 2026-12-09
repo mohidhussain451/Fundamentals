@@ -15,3 +15,6 @@ Session 03:
 Session 04:
 - Edited a copy of the master constraints file to map switches and LEDs to the inputs and outputs of the 8 bit adder
 - Fixed layout/formatting of README and repo overall + some addition of comments to boilerplate code
+
+Session 05:
+- Learnt about Muxes, wrote up a n to 1 mux and its testbench
