@@ -1,7 +1,5 @@
 # Fundamentals
 
-Comprised of around 24 sessions, to learn the basics in regards to digital design and embedded
-
 Session 01:
 - Truth Table and K-Map for Full Adder
 
